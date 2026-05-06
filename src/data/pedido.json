@@ -1,0 +1,11 @@
+[
+  {
+    "codigo": 1,
+    "dataHora": "2026-05-06T00:17:22.213Z",
+    "clienteCpf": "123456789",
+    "clienteNome": "Antonio Augusto",
+    "produtoNome": "Teclado Mecânico",
+    "produtoPreco": 349.9,
+    "situacao": "pago"
+  }
+]
